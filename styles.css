@@ -1,0 +1,45 @@
+header {
+    background-color: #6d597a;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px;
+}
+
+footer {
+    background-color: yellow;
+}
+
+.centered {
+    text-align: center;
+}
+
+.intro {
+    max-width: 400px;
+    text-align: left;
+}
+
+.header-image {
+    border-radius: 32px;
+}
+
+.heading-text {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.main-section {
+    max-width: 500px;
+    margin: auto;
+}
+
+.favorite-box {
+    border: 3px solid #FCC244;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+.title {
+    border: 3px solid #00471B;
+}
